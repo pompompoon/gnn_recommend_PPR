@@ -35,6 +35,10 @@ python main.py --all --db-password パスワード
 # 可視化
 <img width="1416" height="818" alt="image" src="https://github.com/user-attachments/assets/641cf6bd-3044-4972-92b4-6282ce70010c" />
 
+#Neo4J（IDに対する購入履歴）
+<img width="724" height="401" alt="image" src="https://github.com/user-attachments/assets/0aa84a4b-8755-4d1e-b477-f6b9b8beca4d" />
+
+
 # GAT → APPNP比較
 
 <img width="889" height="325" alt="image" src="https://github.com/user-attachments/assets/596aa118-b44e-42df-a352-23108993eaef" />
